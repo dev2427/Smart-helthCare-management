@@ -1,0 +1,1 @@
+package com.smarthealthcare.appointment;import org.springframework.data.jpa.repository.JpaRepository;import java.util.*;public interface AppointmentRepository extends JpaRepository<Appointment,Long>{List<Appointment> findByPatientIdOrderByAppointmentAtDesc(Long id);List<Appointment> findByDoctorIdOrderByAppointmentAtAsc(Long id);long countByStatus(AppointmentStatus s);}

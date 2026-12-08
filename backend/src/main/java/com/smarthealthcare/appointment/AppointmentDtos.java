@@ -1,0 +1,2 @@
+package com.smarthealthcare.appointment;import jakarta.validation.constraints.*;import java.time.OffsetDateTime;
+public class AppointmentDtos{public record Create(@NotNull Long doctorId,@NotNull OffsetDateTime appointmentAt,@NotBlank @Size(max=500) String reason){}public record Update(@NotNull AppointmentStatus status,@Size(max=2000) String consultationNote){}public record View(Long id,Long patientId,String patientName,Long doctorId,String doctorName,OffsetDateTime appointmentAt,String reason,AppointmentStatus status,String consultationNote){}}

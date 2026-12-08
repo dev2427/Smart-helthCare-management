@@ -1,0 +1,1 @@
+import axios from'axios';const api=axios.create({baseURL:import.meta.env.VITE_API_BASE_URL||'http://localhost:8080/api',timeout:20000});api.interceptors.request.use(c=>{const t=localStorage.getItem('careflow_token');if(t)c.headers.Authorization=`Bearer ${t}`;return c});export default api;

@@ -1,0 +1,1 @@
+package com.smarthealthcare.doctor;import org.springframework.data.jpa.repository.JpaRepository;import java.util.*;public interface DoctorProfileRepository extends JpaRepository<DoctorProfile,Long>{Optional<DoctorProfile> findByUserId(Long id);}

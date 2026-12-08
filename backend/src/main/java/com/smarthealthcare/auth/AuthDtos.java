@@ -1,0 +1,2 @@
+package com.smarthealthcare.auth;import jakarta.validation.constraints.*;import com.smarthealthcare.user.Role;
+public class AuthDtos{public record Register(@NotBlank @Size(max=120) String fullName,@NotBlank @Email @Size(max=180) String email,@NotBlank @Size(min=8,max=72) String password,@Size(max=30) String phone){}public record Login(@NotBlank @Email String email,@NotBlank String password){}public record UserDto(Long id,String fullName,String email,Role role,String phone){}public record AuthResponse(String token,UserDto user){}}
